@@ -196,3 +196,119 @@ footer {
     color: #64748b;
     font-size: 13px;
 }
+
+/* Tablet Responsive Design */
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 20px;
+    }
+
+    main {
+        width: 100%;
+    }
+
+    form {
+        flex-wrap: wrap;
+    }
+
+    form div {
+        min-width: 200px;
+    }
+
+    article {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    article label {
+        min-width: 180px;
+    }
+
+    article time {
+        margin-left: auto;
+    }
+}
+
+/* Mobile Responsive Design */
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    header p {
+        font-size: 13px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    section h2 {
+        font-size: 18px;
+    }
+
+    form {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    form div {
+        width: 100%;
+    }
+
+    form button {
+        width: 100%;
+    }
+
+    section > div:first-of-type {
+        display: flex;
+        gap: 6px;
+    }
+
+    section > div:first-of-type button {
+        flex: 1;
+        margin-right: 0;
+        padding: 9px 5px;
+        font-size: 12px;
+    }
+
+    article {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 13px;
+    }
+
+    article label {
+        min-width: 0;
+        flex: 1;
+        font-size: 13px;
+    }
+
+    article span {
+        font-size: 11px;
+    }
+
+    article time {
+        width: 100%;
+        margin-left: 25px;
+        font-size: 12px;
+    }
+
+    article button {
+        flex: 1;
+        padding: 9px;
+        font-size: 12px;
+    }
+
+    footer {
+        font-size: 12px;
+    }
+}
