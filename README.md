@@ -16,4 +16,4 @@ A responsive Todo Application built using HTML5 and CSS3.
 - GitHub
 
 ## Repository
-https://github.com/YOUR_USERNAME/todo-application
+https://github.com/mohibkhan2001/2.-todo-application
