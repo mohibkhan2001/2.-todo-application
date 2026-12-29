@@ -1,18 +1,19 @@
-
 # My Daily Tasks
 
-A simple Todo Application built using HTML and CSS.
+A responsive Todo Application built using HTML5 and CSS3.
 
 ## Features
-
-- Add tasks with title, due date, and priority.
-- View All, Active, and Completed tasks.
-- Edit and Delete task buttons.
-- Priority levels: Low, Medium, and High.
-- Responsive design.
+- Task title, due date and priority.
+- All, Active and Completed filters.
+- Low, Medium and High priority labels.
+- Responsive desktop and mobile layouts.
+- Edit and Delete buttons.
 
 ## Technologies
-
 - HTML5
 - CSS3
-- Git and GitHub
+- Git
+- GitHub
+
+## Repository
+https://github.com/YOUR_USERNAME/todo-application
